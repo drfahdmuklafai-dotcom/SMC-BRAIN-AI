@@ -1,0 +1,8 @@
+{
+  "name": "SMC BRAIN AI",
+  "description": "Production-grade Smart Money Concepts (SMC) algorithmic trading system with MQL5 MetaTrader 5 integration, Python analysis & risk engine, WhatsApp Business Cloud API control, and Arabic RTL Android application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

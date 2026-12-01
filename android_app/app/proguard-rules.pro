@@ -1,0 +1,4 @@
+-keep class com.smcbrain.ai.data.** { *; }
+-keep class com.smcbrain.ai.BuildConfig { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

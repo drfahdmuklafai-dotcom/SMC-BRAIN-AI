@@ -1,0 +1,9 @@
+# Production Python Dependencies (Pinned Stable Versions)
+# Note: Core modules also run cleanly on Python 3.11 stdlib for zero-dependency verification.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+httpx==0.28.1
+python-dotenv==1.0.1
+pytest==8.3.4
+MetaTrader5==5.0.4874; platform_system == "Windows"

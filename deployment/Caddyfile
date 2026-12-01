@@ -1,0 +1,12 @@
+# Caddy Reverse Proxy with Automatic HTTPS/TLS for SMC BRAIN AI
+# Replace api.your-domain.com with your actual VPS domain pointing to this server.
+
+api.your-domain.com {
+    encode gzip
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+    }
+    reverse_proxy 127.0.0.1:8000
+}
